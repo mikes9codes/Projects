@@ -1,6 +1,102 @@
 {
   "listings": [
     {
+      "id": "78625515a32106",
+      "title": "Costway Foldable Plastic Chairs Set of 4/6/8/12 with Curved PP Seat - White - 12-Piece - 12 PCS - Set of 12",
+      "price": "$206.39",
+      "price_numeric": 206.39,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQZprLmjFBM3DdXVcMvOdlKvkR8_hdaJyu0iewtQ88D7TzAUw_g7slheCdo7gsy5HuJ46uasbG7YKySCGqkKOZDng4kF4Mwnx_4AIDJz9ty3qIwthDnnArrPg",
+      "listing_url": "",
+      "source": "Bed Bath & Beyond",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "084503b81fee9c",
+      "title": "Stacking Chairs - 12 Pack - Black - Terrace by Regency",
+      "price": "$505.00",
+      "price_numeric": 505.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSlTR8zZVLJ8qAd1ZCGxuzFqIBKE22_i9udFI0NWIpBhvDd3ym9ITHIq5YctMgAz4xMg1JoJXlfvOXSI-IGrhyx7KPTwRDvtFmzjvQ3pKi7c6fvuaJvf1rszw",
+      "listing_url": "",
+      "source": "Madison Liquidators",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "1648cdcd4e8612",
+      "title": "Wooden Dining Chairs Set Mid Century Modern Fabric Upholstered Dining Room Chair Red Barrel Studio Number of Chairs",
+      "price": "$739.99",
+      "price_numeric": 739.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSPl9FhIvwhUS6ad35a3YHKNqG8lO_F0zScnA6XB4uarlvg87TxGNgdBLRmDybWsd4E9Wm4-y6Fb6a6hP737Z6YoV0i9zUMQ_lmjz9TBf9i",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "f6485090bcbdc1",
+      "title": "Williston Forge Gray Stackable Metal Side Chairs",
+      "price": "$829.99",
+      "price_numeric": 829.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQicx4cU3TF8_7j3t3pg9pKF6XGttSNf-L-gW0CUEgnQkBeX_6Xygh-M-TnQFyXAl7hCBiNQCZYUuI-191m7emuJ1zkWKkT7k1gjfJM4rq_",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "a68a045ac412ca",
+      "title": "Curved Back Upholstered Dining Chair Hokku Designs Upholstery",
+      "price": "$879.99",
+      "price_numeric": 879.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSNuuFkharPKNxOd9K--DDChSBX-8jVuSpQbePi_KmKvumnSQ9pDSCEifyycDEDgxGJDN9zDXTbdRwzu4mRjXbSCX4hBQZLtifRPBcgkHSTYPRbJKyQmtI2",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "1dc5747c2cb705",
+      "title": "Laurel Foundry Modern Farmhouse Modern Windsor Dining Chair",
+      "price": "$899.94",
+      "price_numeric": 899.94,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSNQugcuNWHAmWqInVAamyPEOP57ql5ph11AY-Zkb2Mg46T6f8KOZ2F1Mi9CgKB5Jz67pJ7xA2TLzp2Eb_7G8tkAL_s6hsJWSE0A6Ji3yM",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
       "id": "849f380e565685",
       "title": "Bronxton 17\" Wide Wooden Dining Chairs With Cross-Back Design Gracie Oaks",
       "price": "$930.00",
@@ -14,7 +110,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "364f068b860013",
@@ -30,15 +126,15 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "4c3a57592fbfa0",
-      "title": "Belden Brown Woven Rope Fabric Plastic Frame Dining Chair (Set of 12) - Dining Height",
+      "id": "201126294db9f5",
+      "title": "Belden Black Woven Rope Fabric Plastic Frame Dining Chair (Set of 12) - Dining Height",
       "price": "$1,139.99",
       "price_numeric": 1139.99,
       "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS-fZ0--V1mnnOEojQZNsofuwi8YveNhWpu4O_q-q1_DvTgZD-eM6h6dw_X5cK_d0tL5O79CAprpDIN1m4sJ7GhpouO-99yR6h_S85X3-c",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQCeA8lgp2p3XFRYpG9gsDoNTY84bEISFu5o64SyWXqx3AQHyRf6ztXpVztTlCSddFNXIV47Y66rBjRz79gXPFTF-4PDPJo2NDNDIRXMxs",
       "listing_url": "",
       "source": "Bed Bath & Beyond",
       "source_type": "google shopping",
@@ -46,7 +142,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "132f809a80d9c8",
+      "title": "Belen Blue Woven Rope Fabric Plastic Frame Dining Chair (Set of 12) - Dining Height",
+      "price": "$1,149.59",
+      "price_numeric": 1149.59,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSOK3Qp63rJsjDgAjMTCRjLDnR82vYfF2S-DqMZKHAhQPcUuySIBiiRpa3Ah6-KlMZFWP_BIyzlk3oCFFVp3rG2SPSgdh2uQUjKUOLS9Z6a",
+      "listing_url": "",
+      "source": "Bed Bath & Beyond",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "b561dfd23e6aa4",
@@ -62,31 +174,31 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "943d7677bea370",
-      "title": "Set of 12 Ricardo Woven Rope Fabric Dining Chair with Plastic Frame Hokku Designs",
-      "price": "$1,399.99",
-      "price_numeric": 1399.99,
+      "id": "aae814787abf99",
+      "title": "Modern Dining Chairs Set White PU Leather Dining Room Chairs with Silver Stainless Steel Legs, Upholstered Chairs with High Back and Metal",
+      "price": "$1,175.49",
+      "price_numeric": 1175.49,
       "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRlkoSrNz_vqtyvF-sEO3bgZfr-RUCqQaURHTlHK4KgCBuyRZ4MsOHz6OBXOEv9BtICdbuz5-efelJRRjBAJFmVWNgyCYqYrpqfInYg03Wf_wqGKudW17AN",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSWDMNPdgfw-g_Uew6gGQt1DW8rN3qg6lxcrnA1wBWShU7RQeBBdIKalOqEEdsdUmDsfr9b3Ryxuj3LCBGAaxtc7SoPTM9aWWISnnehhpgtWOOXv44GJU4K",
       "listing_url": "",
-      "source": "Wayfair",
+      "source": "Bed Bath & Beyond",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "132f809a80d9c8",
-      "title": "Belen Blue Woven Rope Fabric Plastic Frame Dining Chair (Set of 12) - Dining Height",
-      "price": "$1,436.99",
-      "price_numeric": 1436.99,
+      "id": "1dd949ca755379",
+      "title": "Luxury PU Leather Parsons Dining Chairs Side Chairs with Rolled Back and Stainless Steel Legs - White and Gold - Set of 12",
+      "price": "$1,245.49",
+      "price_numeric": 1245.49,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSOK3Qp63rJsjDgAjMTCRjLDnR82vYfF2S-DqMZKHAhQPcUuySIBiiRpa3Ah6-KlMZFWP_BIyzlk3oCFFVp3rG2SPSgdh2uQUjKUOLS9Z6a",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQxh7dns2cRu3s_AQEdyhJ1FJQA8_TDrgwDcGWCHJ9FTzBKhkUNdr442AWF68fHDLBrGTMKfdVupOZxnXOK2PoKeJHFz0eOWV16xWtui5fnaFCdp7Cl0d4Kaw",
       "listing_url": "",
       "source": "Overstock",
       "source_type": "google shopping",
@@ -94,7 +206,71 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "64c394facf7f58",
+      "title": "Modern White Boucle Dining Chairs with Brushed Gold Stainless Steel Legs and High Back - Set of 12",
+      "price": "$1,381.99",
+      "price_numeric": 1381.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS2OIkXQcBzSyJ9iA3nMGWTdPtPymHktKdj9KpqmYvAuzS6bDAUgmUKuW37XaRT8N74VNoWPBoIBlT4eOzbIJOjZASunbS6ASTvnjU2jGxr",
+      "listing_url": "",
+      "source": "Overstock",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "3f925bd2e723e2",
+      "title": "Set of 12 Goodin Woven Rope Fabric Dining Chair with Plastic Frame Corrigan Studio",
+      "price": "$1,399.99",
+      "price_numeric": 1399.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSHex4a34xDgVV-TF_WIZKL_ewVcJo1IxpE8B-M3sy5oRJIDrycVLoPPl_tVajbO2fjxCxKTUuqO1i92N-RoXHcnPLLw5Y0IZsGjNujBkY",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "4c3a57592fbfa0",
+      "title": "Belden Brown Woven Rope Fabric Plastic Frame Dining Chair (Set of 12) - Dining Height",
+      "price": "$1,424.99",
+      "price_numeric": 1424.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS-fZ0--V1mnnOEojQZNsofuwi8YveNhWpu4O_q-q1_DvTgZD-eM6h6dw_X5cK_d0tL5O79CAprpDIN1m4sJ7GhpouO-99yR6h_S85X3-c",
+      "listing_url": "",
+      "source": "Overstock",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "e15185dade41e8",
+      "title": "Set Gooden Woven Rope Fabric Dining Chair with Plastic Frame Corrigan Studio",
+      "price": "$1,439.99",
+      "price_numeric": 1439.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTNtOFGUXU5nVBwxbYBYJrfxqnlziaW70E4BXjz49My7W29UU4w-KsiIiocfC_QgwgrGfYKb4-XHNjLd2744ZAtOylAshajAb76XzgpCeyW22m5vJHPsFGrlg",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "3e756f6299b112",
@@ -110,7 +286,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "d002cfb91693a4",
+      "title": "Set of 12 Chippendale mahogany dining chairs",
+      "price": "$1,546.92",
+      "price_numeric": 1546.92,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcThiAMuaWuiW5g3zL08dAnERvjj9wIAyk150y07Vevddy9HKQdIbqHnLUfq_x9pQCrOA6X6T1GMzERvsaRQuU1OrA4kf6b31g",
+      "listing_url": "",
+      "source": "Veirhanen",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "1f7a0a7271af79",
@@ -126,15 +318,31 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "49ad4fb566218b",
-      "title": "Mercer41 Modern Blue Velvet Upholstered Dining Chairs with Brushed Gray Stainless Steel Legs",
-      "price": "$2,149.99",
-      "price_numeric": 2149.99,
+      "id": "4b6e302934baca",
+      "title": "Farmhouse French Blonde Dining Chairs, 1950s, Set of 12",
+      "price": "$1,602.97",
+      "price_numeric": 1602.97,
       "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSr4lEtIIN4K1D5c84Nf_4kH6ccAEfL4epFASO3A6uDuyrVRQfniRKXwQOoatagPgeymBdkfJRRiS2IfJO5-EJmhZxg5ZGP25M3ChygTxyKUWh8lZSU2houaQ",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ6hIZWej4jbpyaywBzMRfBKXLp9XhQbWh7usqbH0QstEsPMjPqK5EJrfyqGS5PECWkHRaDVgHBJwtTCFW0Vk6igu_Ql8yM",
+      "listing_url": "",
+      "source": "Pamono.eu",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "4c925f82856254",
+      "title": "Mercer41 White Velvet Upholstered Dining Chairs Set Luxury Glam High Back Chairs with Curved Backrest and Polished",
+      "price": "$1,839.99",
+      "price_numeric": 1839.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQnrp9im6PRKpfIcUxMR_NWnmjD6RtzIXPrkwGpBRNUGh7CWDgYVTwwqXb65GjKB_JZQf4kIiiTezn3fNxqgDsJaB1bPLpW014KYwXucF9wZouLZ-XOTyyTrA",
       "listing_url": "",
       "source": "Wayfair",
       "source_type": "google shopping",
@@ -142,23 +350,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "838628949514a7",
-      "title": "Set of 12 Vintage Mid Century Modern Slatted Wood Folding Chairs - Romanian Modernist Dining Event Chairs - Designer Trade Lot",
-      "price": "$2,150.00",
-      "price_numeric": 2150.0,
+      "id": "95a31adc17a9bd",
+      "title": "EMU Arc En Ciel Resin Metal Dining Chair (Set of 12)",
+      "price": "$2,100.00",
+      "price_numeric": 2100.0,
       "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSOZTA6Z2U_I3ZDH3Ko8mIL0ROcZ4mX2opsUuNUuyhl2jB48kt_K2sMaEW4fv4KMkNcdJFCW_JZOvhKPPL84OW011ZbWKqx-csQfgzkCeRKt_H-Y7RlqL3cIg",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSPW2uWnHRji7g9wLFd2R0U9NOudTevpNRqKUB6SJjfvg0tBv0snes5cQmzuCBeH1rsqkLGIigROfw_UuA7Er6ElkhvuLf5JKIVT_ROEbP-KBpgh8Cb3z_9",
       "listing_url": "",
-      "source": "Etsy - Popsplace",
+      "source": "LuxeDecor",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "2f8887db8c9177",
@@ -174,23 +382,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "8e088f9adb2996",
-      "title": "AUZ Modern White Faux Leather Dining Chairs with Geometric Polished Gold Stainless Steel Legs",
-      "price": "$2,299.99",
-      "price_numeric": 2299.99,
-      "description": "",
-      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTbfRk68V9nw99SIoWSAEckEhGe21sGQo-F6rC-BdvIZz2cKdwUs8yxXiEY5G9_45xh5CeUNqCJZTnI7uWNVGFW3-e84smy0E6HJJFGNKArWykx51-5hTYShg",
-      "listing_url": "",
-      "source": "Wayfair",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "86515169481244",
@@ -206,23 +398,71 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "4acf3b9a1f4518",
-      "title": "Bistro Chairs from Luterma, Set of 12",
-      "price": "$3,534.00",
-      "price_numeric": 3534.0,
+      "id": "7b9d329541fc38",
+      "title": "Open Back Upholstered Dining Chairs Set George Oliver Upholstery",
+      "price": "$2,799.99",
+      "price_numeric": 2799.99,
       "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTeogVnNr2DutNcMsZC3iAUwc-Rqxy3m_DM3MyDCf64fEr7HRhEF6pdcUJokUo8H0_Y790rFH60DdoPynI7ml2Ru6Aic2Ue23ypwnEwqYYhQ6O6N-xZ2CMBhw",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSy76HKnDGgXcV7bHrTW-VJXIqYnsQTKvQk3eLOjniI1P7dnT9eROYn0nGn9xXwYSPkt2Zv5hvKlCzgQFvxYDtlQyPDUaiA2ANWvQwAEotlhi7at6Se5CUBYQ",
       "listing_url": "",
-      "source": "Chairish",
+      "source": "Wayfair",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "c5e34f1bffa5d5",
+      "title": "Modern Dining Chairs Set Ivory Upholstered Dining Armchairs with Curved Wraparound Backrest",
+      "price": "$2,849.99",
+      "price_numeric": 2849.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR5x6Hh6rbPFhUkIrv5Q-Wa3gdJpXaOv4VEe1PGaE3nlOHhruPi28NuXD8t-MbtQqvAfsPtd7kOL4oW0kVh8suenHmzwpgmparNK20Dino_pX4Rj8vCpssjFw",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "08bf7c594c8cfa",
+      "title": "Rustic Folding Farm Table Set with Cross Back Chairs and Cushions Rosalind Wheeler Table",
+      "price": "$2,999.99",
+      "price_numeric": 2999.99,
+      "description": "",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR30vdkph9docAfNpM2pbbKh3WCGTtJbB7trxiBb_JSIGZ-o4WckxAgp4x0K7E_dpy9SfRB5HaRXPeZJf4jhpLCAAD_dw8Yq_ku2-k8M5Kn",
+      "listing_url": "",
+      "source": "Wayfair",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "a2974598d37a9a",
+      "title": "Vintage Set Of 12 Maple Rush Seat Ladderback Dining Chairs",
+      "price": "$3,495.00",
+      "price_numeric": 3495.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSRpNPSlp4Un9ZTTeAMm2Mekjw-Y8q8tIB7bhqL9SXkm0aCdx5wRwW1LhJdf6tTMJtbmePeYZ_yyHJ-9v_jW1UiuBFK3JmQvsF-wI-niQTFRsL7BZH8JUF-Mw",
+      "listing_url": "",
+      "source": "Bucks County Estate Traders",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "b3b22d99dd4368",
@@ -238,7 +478,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "7391f67e384eb5",
@@ -254,7 +494,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "bdd36aa785eb69",
+      "title": "Mission Stow Chairs Walnut stain Set",
+      "price": "$4,040.76",
+      "price_numeric": 4040.76,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSBHDYQgXQopdD6NQGI0ej-GuEZQUqE5kajQGrbroyefMOH6f7PbkAW1v3fTASh-MsftNqeqGgwMoklWSyjQAYR4Bn37PI5uDp1sWpE4yq89Iv6T0son53J",
+      "listing_url": "",
+      "source": "Crafters & Weavers",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "82bc97740b2c51",
@@ -270,7 +526,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "1fda102f40b502",
@@ -286,7 +542,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "8684d55a10a261",
@@ -302,7 +558,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "dec7782d1ef7ee",
+      "title": "SET OF 12 NAPOLI DINING CHAIRS BY DAVID ROSEN FOR NORDISKA KOMPANIET",
+      "price": "$4,470.00",
+      "price_numeric": 4470.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTeLECakRqqTrF6hs7yklceM27XnTfgUSgMnQmU17J9-LcghDqMLC68DbJJ35khKJYrAQM83Vlzj9YHcfCbLOFMXF7Y7QnMLBLqToY_4K-mfmBhwgzqfRl6",
+      "listing_url": "",
+      "source": "Debenham Antiques",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "baba889d348629",
@@ -318,7 +590,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "c88774fcd68939",
@@ -334,23 +606,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "d8066935833959",
-      "title": "Antique Set of 12 Bevan Funnel Georgian Mahogany Dining Room Chairs",
-      "price": "$5,795.00",
-      "price_numeric": 5795.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTRRHX8YP0u0KABzsS1acANY36A52b36lH8-YY83FfbB57vfpMZ1-rIeMvQ-jGdYmQwGlpCBTfHA7IRTYy0nWH4vUVBl-ELhwyxzjy-1EoZJuDS5m_J9OZg6g",
-      "listing_url": "",
-      "source": "Chairish",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "8599ea8789e9d4",
@@ -366,7 +622,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "314f07aa9593bb",
@@ -382,71 +638,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "ad4963f5d9bbc8",
-      "title": "Set Of 12 Designer Dining Chairs, Satin Black, Oak",
-      "price": "$6,000.00",
-      "price_numeric": 6000.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQfRW-khsV6KYtxeZyg0oHRBHWCcbxpF0abU-3yvLlechhtVSB6D1Wlms2nPmn-6IGKE19C0bsO_UwJEu_iemTLjRKDEyHR948LQ0dGAMODBdpolXr5KtklgA",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "62700556b7dd13",
-      "title": "Set Of 12 Mid-century Modern Dining Chairs, 1960s",
-      "price": "$6,426.62",
-      "price_numeric": 6426.62,
-      "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT7YWMdCJWt5-iic2L8dLWGa1ZxGbNywgEj6Jaw9BB8QXmPuj4jHm5hdnKLTIJO2my2SFBaiY72a9boW9w2uP6OA2iA_TwTAmuVCBgs8ogpfntp8R9IfinH",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "8d8679a6262375",
-      "title": "Set Of Twelve Elegant Rustic Mid-century Modern Dining Chairs In Oak And Rush",
-      "price": "$6,600.00",
-      "price_numeric": 6600.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQWB0Yk0g6QhXH_N8eKIfn421z9yag4FJdpHWTEkgw5E9siOI430vqIFoP4imgb6r9sumAd1Pv6Ii_LQaoCKzXTS9Y2ck7WY2hkpX7dErLosFBlqqf2TWVk",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "c24500b90f5a34",
-      "title": "Set of Twelve Elegant Rustic Mid-Century Modern Dining Chairs in Oak and Rush",
-      "price": "$6,600.00",
-      "price_numeric": 6600.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ6STARupmghAg0OeQZ4pPMdP4a40uS04DsjJ6Ku3eE2_VnJE_n0D0hQ4pPSXWyWRDDfCj51sdjfvyDsVyBZGE2jSeWJcf65fsNAsDoaWZmt86AkSHJt-vz",
-      "listing_url": "",
-      "source": "Fabriek.NL BV Morentz",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "4f94e7f9eeb6db",
@@ -462,7 +654,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "8b6c6674a1f1ce",
@@ -478,29 +670,13 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "7ff3097d9a4f70",
-      "title": "Set Of 12 Art Deco Style Chairs, White Wood And Fabric",
-      "price": "$6,862.32",
-      "price_numeric": 6862.32,
-      "description": "",
-      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSlesA_X_ASHSwenRtjAYraDKXjyvqUc64R4TzdLFvM0SeZyhmwiFmm5A234EkqpmNmRXDf31LMhxL1tGSV4L-5cBVt0xE4OeEQ7FieSOqboyPs2OVzD23r",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "f7e969ae3ca16e",
       "title": "Antique Set 12 French Walnut & Black Leather Dining Chairs 19th Century",
-      "price": "$7,163.56",
-      "price_numeric": 7163.56,
+      "price": "$7,176.25",
+      "price_numeric": 7176.25,
       "description": "",
       "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcScIceDUohpAmD6_sChRmKT9zqRWaKiTxP-EbI_-eBhf-dyJeCpAr99f_QRHWiAW8AHcC7JEhHPGHcAHk8AU60cqWb-xTPmxE6p6nTLQExd3EJzR6J2oFfDyw",
       "listing_url": "",
@@ -510,7 +686,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "1bfd5cddfd51ff",
+      "title": "Antique French Dining Chairs Louis XV Set of 12",
+      "price": "$7,200.00",
+      "price_numeric": 7200.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSXAm2DmtW-GA_6POEbPVMt3-DG9DEbXvZwMT-hrWProY62-gYz_-I48T3CWpIc3StQe-ZCN48czX3YuMfa1SAuTavtPD6JCQ",
+      "listing_url": "",
+      "source": "The Paradise Antiques",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "69e4c11e3d5a01",
@@ -526,7 +718,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "d7f5f83b38054f",
@@ -542,29 +734,61 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "c1375c47e305f5",
-      "title": "Antique Set of Twelve Italian Dining Chairs With Cabriole Legs, Early 20th Century",
-      "price": "$8,000.00",
-      "price_numeric": 8000.0,
+      "id": "7561493af7fc8a",
+      "title": "Mid-Century Modern Dining Chairs, 1960s, Set of 12",
+      "price": "$8,091.00",
+      "price_numeric": 8091.0,
       "description": "",
-      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQVreW_ANInT4bI3wWM6uVi9wUtsaqf64xvj0oCnrEE9705c1HjElAhIvHbEy4WKKMo95A6QNHghtZcpwBCqi6B_yvx03w1tDXDJViqjBOuFEe3Q9cxuZut",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRUQMXfVg3RI7VLCyP_z87YxjIh2d_QCzrV4_gMKQwcNSTptI9HjKfETdhZ-_ciPV_s5PcG8UhCkXGvcmzkt-QhmwxBoG8R",
       "listing_url": "",
-      "source": "Chairish",
+      "source": "Pamono.com",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "e7af7366e9b513",
+      "title": "Zen 12 Person Dining Room Set Cream / 13 Piece Set (12 Dining Chairs & Dining Table) / No Additional Products",
+      "price": "$8,199.00",
+      "price_numeric": 8199.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR8-SlojQzVCljxUDj6DqGxkEROazCiCneGGB0m6-35Q4OEpDOo4c-Du_G0tv9RV4uVXsczonmQmQXtdpVxArlJr3Cia3XJ6kldjpY10qY",
+      "listing_url": "",
+      "source": "Istanbul Furniture",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "5b30789a7071f6",
+      "title": "Nirvana Dining Room Set 12 Person Dining Room Set (12 Dining Chairs & Dining Table)",
+      "price": "$8,599.00",
+      "price_numeric": 8599.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTMM7uEzOo4wv21pAS11p7j6Th4PFg_RpQF4g0aFturTrg6G2adZ2o_y4oifJGqb2ZezRht_sqRXnmFCfXWGFfkgs6KgLy9bJ0PPGhQFi8",
+      "listing_url": "",
+      "source": "Divan Furniture",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "d893a903d43f75",
       "title": "Antique Windsor Hoop & Stick Back Chairs Set of 12 (Circa 1910)",
-      "price": "$8,647.32",
-      "price_numeric": 8647.32,
+      "price": "$8,674.71",
+      "price_numeric": 8674.71,
       "description": "",
       "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRtl4EH3TSu1nF4wkIAOX_V-geiidl3oEs12vyALun6zqkb1Wme3tRtBNiDmO-OaDj9SIbk_U3dA8-jfxOezFBxg8xjOkQBcg4rMaK4_9ExfrSCN7TefbsR",
       "listing_url": "",
@@ -574,23 +798,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "2e4b5fb2619018",
-      "title": "Set Of 12 Rosewood Dining Chairs With Green Upholstery, Denmark, 1960s",
-      "price": "$8,765.25",
-      "price_numeric": 8765.25,
-      "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQyS0ptYe5vdcdkBXYeRx-r3r4MsBSA_CkMcgHp0GfZIFYfpOLk0It-2soP9MNONZrNr4nI5KjM6G3fhBwn1R0qNe_t0aSaktZ-AzczitGgTYVUi_Oz8anW",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "7e40daa9a71dda",
@@ -606,7 +814,39 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "2e4b5fb2619018",
+      "title": "Set Of 12 Rosewood Dining Chairs With Green Upholstery, Denmark, 1960s",
+      "price": "$8,807.23",
+      "price_numeric": 8807.23,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQyS0ptYe5vdcdkBXYeRx-r3r4MsBSA_CkMcgHp0GfZIFYfpOLk0It-2soP9MNONZrNr4nI5KjM6G3fhBwn1R0qNe_t0aSaktZ-AzczitGgTYVUi_Oz8anW",
+      "listing_url": "",
+      "source": "1stdibs.com",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "170cd7f93a2714",
+      "title": "13 Piece Solid Wood Dining Set with 12 Chairs - Classic Brown Finish for Elegant Gatherings & Comfort",
+      "price": "$8,882.00",
+      "price_numeric": 8882.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSxymvYLJrN2yXfK1_F62CG-iqsanTqAm6e86HTi9iLJSvmlHgQL_Svj4_XsRiyXUjJfMQDaRgLpVFv7pC4xK4u3oaro8b23M5oKprabqz7UwaiWaPVc-uh",
+      "listing_url": "",
+      "source": "English Elm",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "b9f647a45c2840",
@@ -622,61 +862,13 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "f02193067369dc",
-      "title": "Set Of 12 Contemporary Dining / Conference Chairs Fully Upholstered In Leather",
-      "price": "$9,650.00",
-      "price_numeric": 9650.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSjjgPc_S4oqE5DuFGz8yBupxgmlLvUPEFU1Ut0Y8_TywP1i8GdkTdWoTTlfS5wdycXTf_CTKmtSuSakEXhiyH6SoUEnlXoxdC8HLv7bwp0XPqenWaNmCbK",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "5ceabb20edab7a",
-      "title": "Vintage Set of 12 Contemporary Dining | Conference Chairs Fully Upholstered in Pearl Gray Leather",
-      "price": "$9,700.00",
-      "price_numeric": 9700.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSNSriLZG45-OcJnN82V1Odf7OJ2QDm6D2UGOHYUA5BOUStZHL2AU6JRI8SeC1-LZH3nE0sk8U3ApnfkKfBA-NQrpQXynfH-dmxlBlprdp6JvabweR1hZm8",
-      "listing_url": "",
-      "source": "Chairish",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "281256d60a9aa8",
-      "title": "Venetian Style Carved/Painted Wood Dining Chairs - Set of 12",
-      "price": "$9,800.00",
-      "price_numeric": 9800.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT0BifHG7GCPWDWsrYwC9jDVoXth6kH9aF2KNrnyLZoBoFlqqogryXfI5sWYDGdRvG-_MMVPUWuwAzN0eNhSFg5z2S_L6HK6dJ9a_jq5ahRQIbv4HgkImrR",
-      "listing_url": "",
-      "source": "Chairish",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "2ef1dc82378efd",
       "title": "Twelve Fully Restored Erik Buch Dining Chairs Custom Reupholstery Included",
-      "price": "$9,803.31",
-      "price_numeric": 9803.31,
+      "price": "$9,850.26",
+      "price_numeric": 9850.26,
       "description": "",
       "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR2_hLeIs5ry9lis4KNtxl9HAHtM6E7gnLj8icBn1sjSBqOcv2aK87POF7NeLlxV-S_Uw5o5G8Zq_sJt_54ITKjEkVXmXwBHrm4ksPGw1-VR0dvGEFD6My5Gw",
       "listing_url": "",
@@ -686,7 +878,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "c70c84b465f5d9",
@@ -702,23 +894,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "1dc2737fdcc319",
-      "title": "Set of 12 Pia Dining Chairs in Walnut and Teak by Poul Cadovius, Danish Mid Century Design, 1950s",
-      "price": "$10,900.53",
-      "price_numeric": 10900.53,
+      "id": "9005242086963d",
+      "title": "Fairbanks Modern Solid Wood Dining Table & Cane Back Chair Set Table + Chairs",
+      "price": "$10,199.15",
+      "price_numeric": 10199.15,
       "description": "",
-      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTgxxAsts7g0JuFyHZ7Buw7v5aYSu3MMLeCvn4kiTNR5zHw9psZptfau_PKquRlIl3TPxuEqOe-I3y-QAOkTvPHGHUQZOqxyptg95V3k9hQ-T9a-_8E0Ln_",
+      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSabuyC3zNEtbTBz_Uoyh8Hd9xUfF4EA1AoM-0INJZCMOaOb9esolV98uOm2saMDhbDY-0zB00XBJzZ-mOkYxu0kPeN19Yx9RZP0sPq0YJxdYohYOylTeIZng",
       "listing_url": "",
-      "source": "Etsy - Seller",
+      "source": "theruralart.com",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "0ff5a93c382f60",
@@ -734,55 +926,39 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "15be21291994f7",
-      "title": "Set Of 12 Milo Baughman 1187 Thin Line Chrome Dining Chairs",
-      "price": "$12,000.00",
-      "price_numeric": 12000.0,
+      "id": "ffb1a85c4aa1da",
+      "title": "Niels Moller Models 55 and 71 Mid Century Danish Teak Dining Chairs - Set of 12",
+      "price": "$11,995.00",
+      "price_numeric": 11995.0,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTqgDp_daLrpFNtOhJkR4q5Hfs7r017selUrgU0Q4Pt1KmWn9d2whu-WTE-ZNKv1VV4l0Nu1MBofbOX8a8dvUtYyUzvAMAjQlQbA6EWDgTG5Fd-UBCTZe7wAg",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQp2Ui49OUjqYOf4SBEQP-G6xpvDK6O3dzi-2YBAuOK56MyZyDPH7r7plMuIVzQrXkbtO1gK0cnCSvF6lnMXls_DoP7kEFgUxYByU788jCfSsTnW4dgRchE",
       "listing_url": "",
-      "source": "1stdibs.com",
+      "source": "Modern Hill Furniture Warehouse",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "62e29d61a3d19e",
-      "title": "Set of 12 Dakota Jackson Modern Leather Maple Dining Chairs",
-      "price": "$12,800.00",
-      "price_numeric": 12800.0,
+      "id": "39a59d480198f5",
+      "title": "Hiroyuki Toyoda for ICF Mid Century Leather and Chrome Dining Chairs - Set of 12",
+      "price": "$11,995.00",
+      "price_numeric": 11995.0,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS_plx7iGxnwMsPF7qIvtYWUyokBuptyDCb1efMTHZrSuPq3XntNT-k_-reLY-2QcvNKlLJNl6m1mlRZyZQ3XU-4x9JgPtnUO6Gec1Sggf-gIZJhZPgneecOg",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRnDoDR-HyXMx1cNtvJOVJcqeLJQBoeUQFKHQC0Z6QNVC-eVPs1ZjUV50JIpvv7wI-hlGLLgew0OsXN3psFfr1LkL4Pn17NSQ8lULuXnEiSdYWBKBj3K6x4",
       "listing_url": "",
-      "source": "Chairish",
+      "source": "Modern Hill Furniture Warehouse",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "d9e57ab5fba2e6",
-      "title": "Set Of 12 Dakota Jackson Modern Leather Maple Dining Chairs",
-      "price": "$12,800.00",
-      "price_numeric": 12800.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQzdVn1LoZF2jeaq1ZdjA-IE6bbhAob-_IpUEfuzzrF13CycG_6gZ5PtEU2vYh5HckfE60IqoMVvOM67QzgrKHHMgS_UtPfvTPtY3e98WvXDdRppAcu5wdpMQ",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "b64223de6b0574",
@@ -798,29 +974,13 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "02b379ce554cef",
-      "title": "1960s Set of Twelve Risom Dining Chairs, Model C-140 by Jens Risom Designs in Walnut with Original Fabric",
-      "price": "$14,000.00",
-      "price_numeric": 14000.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQrB2cshjdpDEyhv7R-fB9chVElh-V8ruSh-mabfBTTe4k_6Q5H_mRtNv5E5JAfbgpD8zQE6CUhvRRFMYS_O9U6FWU6h3qEgETjMVVYtG5HbNsnwWV0lGRhkCw",
-      "listing_url": "",
-      "source": "drosemod.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "6afb19823fcac2",
       "title": "1990s Set Of 12 Chairs Carved From Turned Wood With Vintage Zigzag Upholstery",
-      "price": "$14,160.34",
-      "price_numeric": 14160.34,
+      "price": "$14,228.15",
+      "price_numeric": 14228.15,
       "description": "",
       "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTWG5RYl2kCda6WvXqDSVA4O3I2-0iGhy4lW7cKPZcHkOpGewBrWOKkB3bXFtL2S5oQQHgsyqsT-SmNLPIC0EC7DFt66ilzoTjItdWBLnfpFh0nfGYjr8_4",
       "listing_url": "",
@@ -830,23 +990,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "180fab84287666",
-      "title": "Mid-Century Modern Italian Wood and Leather Chairs, 1950s, Set of 12",
-      "price": "$14,563.00",
-      "price_numeric": 14563.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT7fTzl0E7kkWaBc2p82vlNsNeWo5TUAf8-y1uH-P7oRJNeoDUfNATumDLqu_NBQr2vV2cro7jHQF8hMXIyg7fBEyouaqKj6EgWLrnLwX1gSYje1tobub4Vvw",
-      "listing_url": "",
-      "source": "Chairish",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "a12f82d1a2c458",
@@ -862,7 +1006,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "b1786f57264bfd",
@@ -878,7 +1022,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "ca6c9119715169",
@@ -894,55 +1038,39 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "73ae4797b18f20",
-      "title": "Vintage Klismos Style Solid Walnut Dining Chairs - Set of 12",
+      "id": "285475ce07f6aa",
+      "title": "Set of 12 Chippendale Style Dining Chairs",
       "price": "$20,000.00",
       "price_numeric": 20000.0,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQF0aufV_jj6D118YR44elmPZmIF64dXeNAMxBTgRH5cFtKXKSpQoprLmQWlBuU_fbONP5tups57NOjPELAuyCdCsF54k5XUQw0lxwQshsV0yp7znXPDulj",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRjtRoKK5Origl1clUPWkDVY-oSKtR3A9mE-V9oJ2yp4l7qK2CI2qbuYd3CcEsTbQ3JfF5M-a8eHRHS54X-v8nFhS84mQjFdt8GTu3Crg3j-KYcXtuLoF-aLQ",
       "listing_url": "",
-      "source": "Chairish",
+      "source": "Casa Branca CB",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "3f2e1c72a66ced",
-      "title": "Nordic Set of Twelve Dining Chairs in Walnut and Velvet by Danish Cabinetmaker",
-      "price": "$22,200.00",
-      "price_numeric": 22200.0,
+      "id": "b22e14a4753cfe",
+      "title": "Luxury Handmade Dining Chairs Set of 12 - Solid Wood & Epoxy Resin by Arditi Collection",
+      "price": "$23,046.53",
+      "price_numeric": 23046.53,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQVXlye0GMcgr62eN2OUE1lXGfcOppZHhD-qIxSRcxvlkBKimxPT4m95msWqWHYkny46-nlXSUNKXnNqSzhHkLfJRJlCt8B3I1NQ3_IQeBdayZ2Yxd4lAo_",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ1brtMttWnO8EBxMZzP3ra8jAPpKzlu_yuziDcZarBZU6K63TIceS-gR-9dIkkY3j7sWsqCFfXOfCpI49HP75Hf1k1HxWd0iQWsV0RConvAGWxuQxY5ski",
       "listing_url": "",
-      "source": "Fabriek.NL BV Morentz",
+      "source": "Wayfair",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "1c5e4cdd56ee3f",
-      "title": "Vintage Dessin Fournir Companies Set of 12 French Moderne Blue Velvet Upholstered Dining Chairs",
-      "price": "$22,995.00",
-      "price_numeric": 22995.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQxh7wg5n-wMDjQUHX-piQBplsRLB_ETbEY51ADgml8mbTuYhy6Ga7O8Ll-5G8k_T4XFBP1Qndsuhxqh9hsVdtN7-SUETlca-9_520W7bkH8b5l4kQYR6G3",
-      "listing_url": "",
-      "source": "Chairish",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "72ad0314cf83fa",
@@ -958,7 +1086,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "73fbfe4f9102d6",
@@ -974,23 +1102,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "4c0cc489432a26",
-      "title": "1940s Set Of Twelve Italian Dining Chairs In Walnut And Rush",
-      "price": "$33,000.00",
-      "price_numeric": 33000.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTfWUHK3uy2clGBUGAKpXYNh5wn1kX8mG2HrbKE4Qd0uewCWS_lQhAOyvr0GT1oTT2nDAj7778oQvEJ54QFdRljJM-gZ4-p4qXnNphiJ9wsP832zrkQgLCqyg",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "6c74e802690f1e",
@@ -1006,23 +1118,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "c69228bf29f63f",
-      "title": "Striking Restored Set Of 12 Vintage Caramel Cane And Black Lacquer Side Chairs",
-      "price": "$38,000.00",
-      "price_numeric": 38000.0,
+      "id": "1951bd1275dd19",
+      "title": "1940s Mid-Century Modern Set of Twelve Dining Chairs in Velvet and Walnut",
+      "price": "$35,400.00",
+      "price_numeric": 35400.0,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQp-lnrGQbLwZ-m5uDsnRFBNVtDueabJYQ-cmRVbKDa8j5kONv6NJQrJFtcQQgh1B_zoAkQd1iyWWM5ajJC6Hh4ugRDWA0VvnsIpk70ERiZ7VrKtx1TPoiMgg",
+      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRkwTT-g4dne5YL5oFmRXlSiXIJXjVcfqX9nsGTRvFRz_Qh27FMu1mpNbF71T5qjHspnuCCDGxlSiE7VpaVTzLXZzmcIqNw-salTZ-vS2hq",
       "listing_url": "",
-      "source": "1stdibs.com",
+      "source": "Fabriek.NL BV Morentz",
       "source_type": "google shopping",
       "location": "USA",
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "6294e283219cb9",
@@ -1038,7 +1150,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "31b02d9186ed18",
@@ -1054,15 +1166,15 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
-      "id": "6fd24e38718044",
-      "title": "Jens Risom Set Of 12 Upholstered Oak Dining Side Chairs, Usa 1960's",
-      "price": "$45,000.00",
-      "price_numeric": 45000.0,
+      "id": "4d75363cb1fd05",
+      "title": "Set Of 12 Louis Xv Oak High Back Chairs With Original Tapestry, 19th Century",
+      "price": "$42,500.00",
+      "price_numeric": 42500.0,
       "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR5smxMaZ8g4aQGt2sub01lJl98uQ_aPlR4RHuCeO0HqgO-nVOVbcNbME2dJgxRinYpXU_deTpiHHdam7ejuD9lkrD5eYa7kG9XvU9tRikLz3EpuuCHxj2K3Q",
+      "image_url": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0Mn4E8jCz895nwtWt6aW76ioNWrmvvWZnPNx4zUdjHqJIgrthU_amAo-h6bK87zK4H8XYUJWLIcbe6k7sfyD6_8LNFpHaWyMYCjdzDi-fDTBFqse8fZOE",
       "listing_url": "",
       "source": "1stdibs.com",
       "source_type": "google shopping",
@@ -1070,7 +1182,23 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
+    },
+    {
+      "id": "a0492bdc003d6b",
+      "title": "Incomparable Set Of 12 Montego Dining Chairs By John Salterini, Circa 1960",
+      "price": "$49,500.00",
+      "price_numeric": 49500.0,
+      "description": "",
+      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSzGE7DSwIz_XaPUtdX7qvpm4ZDE_Gb1mo3OpBcpTi07_tmRVhocwznoJPYxgH2bHCJf1UIfoYCV0Pe6Zt1wMu5tMLZly5sSgUvqcMKM3ESQzuAGBQKWj7gEg",
+      "listing_url": "",
+      "source": "1stdibs.com",
+      "source_type": "google shopping",
+      "location": "USA",
+      "country": "USA",
+      "is_usa": true,
+      "condition": "See listing",
+      "date_found": "2026-12-18"
     },
     {
       "id": "e6011ebe76384d",
@@ -1086,23 +1214,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "c3531b6f3c3442",
-      "title": "12 Dining Chairs 60\u00b0 In Leather And Wood, Italian",
-      "price": "$72,000.00",
-      "price_numeric": 72000.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTsCvWLKlRey5xlaQpi_bmDkGaPxx_JFcVaYwMO9327HPfoLmSZxqlyaZO_iOjELAYMSp6uARocA6ilK3ygN1ZRqtESV35pcVbW_H3ftqdNNcv4cmtsPvmP1Q",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "1d099716da0826",
@@ -1118,7 +1230,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "dd8d2648b64bb0",
@@ -1134,39 +1246,7 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "aa21b8ac4a66ef",
-      "title": "Pierre Jeanneret, French Mid-century Modern, 12 Box Dining Chairs, Teak, Cane",
-      "price": "$84,000.00",
-      "price_numeric": 84000.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSOYQXlE0d_0EEmfTKMsrbFPkpHWzT262xCQGhG6lw5gNOBpkMhUw4E-UxsBMcbDrklUlANCBYlbWpH30jkIlKSGr70-wSiZzrw1-qB43LSkmBo39kiwwzCWg",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
-    },
-    {
-      "id": "fb36aefb03eeae",
-      "title": "Remarkable Set Of 12 Iconic Cane Chairs By Edward Wormley For Dunbar, C 1950",
-      "price": "$96,000.00",
-      "price_numeric": 96000.0,
-      "description": "",
-      "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTNX0ujAyGZF0nv_M8vNktQID80pXrR2EeaAIN2aHVH2ZIF01YXLegX2WPlsJvYWaHBbdCPQBZWKvt8iqfhOmRXplppl7bEa0nF1rLEZcPdjOnCEFsAjnN4cg",
-      "listing_url": "",
-      "source": "1stdibs.com",
-      "source_type": "google shopping",
-      "location": "USA",
-      "country": "USA",
-      "is_usa": true,
-      "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     },
     {
       "id": "b810462de23500",
@@ -1182,28 +1262,41 @@
       "country": "USA",
       "is_usa": true,
       "condition": "See listing",
-      "date_found": "2026-12-17"
+      "date_found": "2026-12-18"
     }
   ],
-  "last_updated": "2026-12-17T14:55:50.785537",
+  "last_updated": "2026-12-18T14:46:20.254780",
   "search_stats": {
-    "total": 74,
-    "usa_count": 74,
+    "total": 79,
+    "usa_count": 79,
     "intl_count": 0,
     "sources": [
       "1stdibs.com",
       "Bed Bath & Beyond",
+      "Bucks County Estate Traders",
+      "Casa Branca CB",
       "Chairish",
-      "Etsy - Popsplace",
+      "Crafters & Weavers",
+      "Debenham Antiques",
+      "Divan Furniture",
+      "English Elm",
       "Etsy - Seller",
       "Fabriek.NL BV Morentz",
       "Furniture Consignment Gallery",
+      "Istanbul Furniture",
+      "LuxeDecor",
+      "Madison Liquidators",
+      "Modern Hill Furniture Warehouse",
       "Overstock",
+      "Pamono.com",
+      "Pamono.eu",
+      "The Paradise Antiques",
+      "Veirhanen",
       "Wayfair",
-      "drosemod.com",
-      "eBay - d-rose-mod"
+      "eBay - d-rose-mod",
+      "theruralart.com"
     ],
-    "avg_price": 17914.67,
-    "date": "2026-12-17"
+    "avg_price": 12833.55,
+    "date": "2026-12-18"
   }
 }
